@@ -662,6 +662,7 @@ Lots of entries taken from https://github.com/awesomedata/awesome-public-dataset
 * [DataMarket (Qlik)](https://datamarket.com/data/list/?q=all)
 * [Datahub.io](https://datahub.io/dataset)
 * [Domains Project - Sorted list of Internet domains](https://github.com/tb0hdan/domains)
+* [GiveRadar - Free global nonprofit/charity database with 8M+ records from 50+ countries ](https://giveradar.com)
 * [Harvard Dataverse Network of scientific data](https://dataverse.harvard.edu/)
 * [ICPSR (UMICH)](http://www.icpsr.umich.edu/icpsrweb/ICPSR/index.jsp)
 * [Institute of Education Sciences](http://eric.ed.gov)
